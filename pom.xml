@@ -7,22 +7,22 @@
 
     <properties>
         <java.version>21</java.version>
-        <maven-surefire-plugin.version>3.5.4</maven-surefire-plugin.version>
-        <maven-compiler-plugin.version>3.14.1</maven-compiler-plugin.version>
+        <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
+        <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
         <maven-compiler-plugin.target>${java.version}</maven-compiler-plugin.target>
         <maven-compiler-plugin.source>${java.version}</maven-compiler-plugin.source>
 
         <omni-coveragereporter-maven-plugin.version>0.4.5</omni-coveragereporter-maven-plugin.version>
-        <jacoco-maven-plugin.version>0.8.14</jacoco-maven-plugin.version>
+        <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
         <consolerizer.version>2.2.3</consolerizer.version>
         <kotlin.version>2.5.0</kotlin.version>
         <kotest.version>5.9.1</kotest.version>
         <jama.version>1.0.3</jama.version>
         <gov.nist.math.jama.version>1.1.1</gov.nist.math.jama.version>
-        <lombok.version>1.18.42</lombok.version>
-        <junit-jupiter.version>6.0.2</junit-jupiter.version>
+        <lombok.version>1.18.48</lombok.version>
+        <junit-jupiter.version>6.1.3</junit-jupiter.version>
         <assertj-core.version>3.27.6</assertj-core.version>
-        <slf4j-api.version>2.0.17</slf4j-api.version>
+        <slf4j-api.version>2.0.20</slf4j-api.version>
     </properties>
 
     <packaging>pom</packaging>
