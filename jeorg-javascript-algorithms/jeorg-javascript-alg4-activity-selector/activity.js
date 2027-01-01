@@ -1,4 +1,3 @@
-const {msg} = require("@babel/core/lib/config/validation/option-assertions");
 let maxActivities = (start, end) => {
     let i, j, tasks = 0, n = start.length;
     i = 0;
